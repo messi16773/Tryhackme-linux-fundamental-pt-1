@@ -15,3 +15,7 @@ grep :- search inside for text
 > :- used to redirect output to a file and overwrite existing contents of the file (or create the file if it doesn't exist)
 >> :- it also redirect but instead of over writing it will just add the out put to the bottom of the file.
 Overall, this room was a straightforward and practical intro to working in the Linux terminal—having these core commands and operators down makes moving on to more hands-on tasks a lot easier.
+![screenshots 1](IMG_20261207_165728_948.jpg)
+>> ![screenshots 2](IMG_20261207_165729_581.jpg)
+>> ![screenshots 3](IMG_20261207_165733_093.jpg)
+>>! [screenshots 4]( IMG_20261207_165740_722.jpg)
